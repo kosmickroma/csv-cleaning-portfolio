@@ -1,0 +1,5 @@
+customer_name,email_address,total_,status,date
+John Smith,john@test.com," 1,250 ",Active,01/15/2024
+Jane Doe,jane@example.com,500,Pending,02-20-2024
+Bob Johnson,bob@company.com," 2,100 ",Active,03/10/2024
+Sarah Williams,sarah@test.com,  750  ,Inactive,04/05/2024

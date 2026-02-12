@@ -1,0 +1,2 @@
+file,status,rows_in,rows_out,duplicates_removed,time_sec
+sample_customer_data.csv,SUCCESS,5,4,1,0.018
